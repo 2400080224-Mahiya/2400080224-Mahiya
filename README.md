@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm SHAIK MAHIYA BANU 👋
 
-<!--
-**2400080224-Mahiya/2400080224-Mahiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Student | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I'm an enthusiastic AI & Data Science student passionate about building intelligent solutions through Machine Learning, Data Analytics, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 **CGPA:** 9.18
+- ☁️ **Certification:** Microsoft Azure Fundamentals
+- 💻 **Projects:** 4+ Projects
+- 🏢 **Internship:** Data Science & Analytics Intern at Future Interns
+
+### 🛠️ Skills & Technologies
+`Python` | `Pandas` | `Scikit-learn` | `XGBoost` | `SQL` | `Power BI` | `Microsoft Azure`
+
+### 🌱 Currently Learning
+- Data Structures & Algorithms (DSA)
+- Machine Learning Operations (MLOps)
+
+### 🎯 Career Interests
+Data Science | Machine Learning | Artificial Intelligence | Data Analytics
+
+✨ Always learning, building, and exploring new technologies!
+
+Connect with me - [Linkedin ](www.linkedin.com/in/shaik-mahiya-banu-772350369)
