@@ -21,4 +21,4 @@ Data Science | Machine Learning | Artificial Intelligence | Data Analytics
 
 ✨ Always learning, building, and exploring new technologies!
 
-Connect with me - [Linkedin ](www.linkedin.com/in/shaik-mahiya-banu-772350369)
+Connect with me - [Linkedin ](https://www.linkedin.com/in/shaik-mahiya-banu-772350369/)
